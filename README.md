@@ -66,7 +66,7 @@ WHERE
     )
 ORDER BY
     Total DESC;
-
+```
 
 ##  Empirical Performance Metrics & Live Terminal Preview
 
@@ -90,8 +90,7 @@ InvoiceId | CustomerId | InvoiceDate | BillingCity   | Total
 ```
 
 
-```markdown
-## 5. Repository Structure & Directory Layout
+##  Repository Structure & Directory Layout
 
 ```text
 ├── README.md                          
@@ -109,13 +108,13 @@ InvoiceId | CustomerId | InvoiceDate | BillingCity   | Total
 ##  Step-by-Step Deployment & Execution Guide
 
 
-# 1. Clone the repository
+### 1. Clone the repository
 ```bash
 git clone https://github.com/Elsamag/sql-enterprise-subquery-optimization-engine.git
 cd sql-enterprise-subquery-optimization-engine
 ```
 
-# 2. Execute the production benchmark script
+### 2. Execute the production benchmark script
 ```bash
 psql -h localhost -U elsamag_admin -d enterprise_analytics -f src/subquery_benchmark.sql
 ```
